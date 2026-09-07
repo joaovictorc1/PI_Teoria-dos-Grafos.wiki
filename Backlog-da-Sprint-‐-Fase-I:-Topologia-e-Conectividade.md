@@ -16,7 +16,7 @@
 * Descrição: Desenvolver um script rápido (em Python, C ou manipulação de texto) para limpar dados irrelevantes e gerar um arquivo CSV ou TXT contendo apenas as arestas (Origem, Destino), facilitando a leitura no programa principal em C.
 # Épico 3: Modelagem das Estruturas de Dados em C (RNF01, RF02)
 ## (Foco no motor do projeto. Implementação autoral, sem bibliotecas prontas)
-* Tarefa 3.1: Implementar estrutura base do Grafo e leitura do arquivo
+### Tarefa 3.1: Implementar estrutura base do Grafo e leitura do arquivo
 * Tamanho: M
 * Descrição: Codificar em C as structs básicas e a rotina de entrada/saída (File I/O) para carregar os milhares de vértices e arestas do CSV/TXT para a memória RAM.
 ### Tarefa 3.2: Implementar o Grafo em Lista de Adjacência
