@@ -20,4 +20,4 @@ Destino final da compilação, onde a sua aplicação executável localmente dev
 Script na raiz do projeto para automatizar a compilação, lendo de /src e /include, depositando os .o em /obj e o executável final em /bin.
     
 ## **.gitignore**
-**Arquivo vital para impedir que os diretórios /obj e /bin (ou qualquer lixo do sistema operacional) subam para o repositório, garantindo que apenas código-fonte, dados e documentos sejam versionados.**
+**Arquivo vital para impedir que os diretórios /obj e /bin (ou qualquer lixo do sistema operacional), além de arquivos sensíveis como o .env subam para o repositório, garantindo que apenas código-fonte, dados e documentos sejam versionados.**
